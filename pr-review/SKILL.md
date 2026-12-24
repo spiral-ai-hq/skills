@@ -22,7 +22,7 @@ Review a change the way a careful senior engineer would: find the real problems 
 1. Get the change itself. Prefer the exact diff:
    ```bash
    git fetch origin
-   git diff --merge-base origin/main...HEAD   # or the PR's base branch
+   git diff --merge-base origin/main HEAD   # or the PR's base branch
    gh pr diff <number>                         # GitHub
    ```
 2. Read the stated intent: PR title, description, linked issue. A change can be correct code and still the wrong change.
