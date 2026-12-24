@@ -39,16 +39,16 @@ Skills that touch legal, medical, tax, immigration or financial work help you pr
 
 ## Skills
 
-- [Software development](#software-development) (65)
-- [DevOps, cloud and security](#devops-cloud-and-security) (13)
-- [Data, analytics and science](#data-analytics-and-science) (32)
-- [Hardware, robotics and embedded](#hardware-robotics-and-embedded) (8)
-- [Games and 3D](#games-and-3d) (18)
-- [Design and media](#design-and-media) (22)
-- [Marketing, SEO and sales](#marketing-seo-and-sales) (24)
-- [Writing and documents](#writing-and-documents) (20)
-- [Business, finance and operations](#business-finance-and-operations) (29)
-- [People, legal and support](#people-legal-and-support) (20)
+- [Software development](#software-development)
+- [DevOps, cloud and security](#devops-cloud-and-security)
+- [Data, analytics and science](#data-analytics-and-science)
+- [Hardware, robotics and embedded](#hardware-robotics-and-embedded)
+- [Games and 3D](#games-and-3d)
+- [Design and media](#design-and-media)
+- [Marketing, SEO and sales](#marketing-seo-and-sales)
+- [Writing and documents](#writing-and-documents)
+- [Business, finance and operations](#business-finance-and-operations)
+- [People, legal and support](#people-legal-and-support)
 
 ### Software development
 
