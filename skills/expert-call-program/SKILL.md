@@ -1,6 +1,6 @@
 ---
 name: expert-call-program
-description: Runs a program of expert network calls for a due diligence or strategy project: call guides per expert profile mapped to hypotheses, compliance guardrails, a fixed per-call notes template, a running hypothesis tracker and an answer-first synthesis across calls. Use when the user asks to "write an expert call guide", "prep for expert interviews", "summarize my expert call notes", "synthesize expert calls" or "track hypotheses from interviews".
+description: "Runs a program of expert network calls for a due diligence or strategy project: call guides per expert profile mapped to hypotheses, compliance guardrails, a fixed per-call notes template, a running hypothesis tracker and an answer-first synthesis across calls. Use when the user asks to \"write an expert call guide\", \"prep for expert interviews\", \"summarize my expert call notes\", \"synthesize expert calls\" or \"track hypotheses from interviews\"."
 ---
 
 # Expert call program

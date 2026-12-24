@@ -1,6 +1,6 @@
 ---
 name: ads-mcp-playbook
-description: Uses Google's and Meta's official ads MCP servers safely: read-only reporting by default, schema-first calls, and a gated dry-run-then-approve path for any budget, bid, status or campaign change, with a change log. Use when the user says "pull my Google Ads data", "check Meta campaign performance", "pause this campaign", "change the budget", or connects an ads MCP server and asks Claude to work in the account.
+description: "Uses Google's and Meta's official ads MCP servers safely: read-only reporting by default, schema-first calls, and a gated dry-run-then-approve path for any budget, bid, status or campaign change, with a change log. Use when the user says \"pull my Google Ads data\", \"check Meta campaign performance\", \"pause this campaign\", \"change the budget\", or connects an ads MCP server and asks Claude to work in the account."
 ---
 
 # Ads MCP playbook

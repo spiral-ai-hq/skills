@@ -1,6 +1,6 @@
 ---
 name: steerco-pack
-description: Turns a project workplan and RAID log into a weekly steering committee update: computed status per workstream with date slip, an answer-first summary slide with decisions requested, milestones, changes since last week, the next two weeks, risks and issues, action titles, and a sponsor email. Use when the user asks for a "steerco pack", "steering committee update", "weekly project status deck", "SteerCo slides" or "status report from the RAID log".
+description: "Turns a project workplan and RAID log into a weekly steering committee update: computed status per workstream with date slip, an answer-first summary slide with decisions requested, milestones, changes since last week, the next two weeks, risks and issues, action titles, and a sponsor email. Use when the user asks for a \"steerco pack\", \"steering committee update\", \"weekly project status deck\", \"SteerCo slides\" or \"status report from the RAID log\"."
 ---
 
 # SteerCo pack

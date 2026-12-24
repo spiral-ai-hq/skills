@@ -1,6 +1,6 @@
 ---
 name: data-cloud-segments
-description: Guides a marketer or Salesforce admin through designing Salesforce Data Cloud (Data 360) segments and calculated insights that answer a business question: reads the org's data model objects first, writes insight SQL, estimates segment size, checks consent and data spaces, and outputs a definition for review before anything is published or activated. Use when the user asks to "build a Data Cloud segment", "create a calculated insight", "audience for activation", "segment customers who..." or "Data Cloud SQL".
+description: "Guides a marketer or Salesforce admin through designing Salesforce Data Cloud (Data 360) segments and calculated insights that answer a business question: reads the org's data model objects first, writes insight SQL, estimates segment size, checks consent and data spaces, and outputs a definition for review before anything is published or activated. Use when the user asks to \"build a Data Cloud segment\", \"create a calculated insight\", \"audience for activation\", \"segment customers who...\" or \"Data Cloud SQL\"."
 ---
 
 # Data Cloud segments and calculated insights

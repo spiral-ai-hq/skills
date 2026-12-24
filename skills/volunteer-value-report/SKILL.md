@@ -1,6 +1,6 @@
 ---
 name: volunteer-value-report
-description: Turns a volunteer-hours export into reportable figures: totals by program, role and month, the share of program delivery carried by volunteers, an in-kind value at a rate the user chooses and cites, and a clear split between skilled contributed services that accounting standards allow to be recognised (US GAAP ASC 958-605) and general volunteer time that is only disclosed. Use when the user says "value of volunteer time", "volunteer hours report", "in-kind volunteer value for our grant report", "contributed services", "volunteer impact for the annual report" or "how much are our volunteers worth".
+description: "Turns a volunteer-hours export into reportable figures: totals by program, role and month, the share of program delivery carried by volunteers, an in-kind value at a rate the user chooses and cites, and a clear split between skilled contributed services that accounting standards allow to be recognised (US GAAP ASC 958-605) and general volunteer time that is only disclosed. Use when the user says \"value of volunteer time\", \"volunteer hours report\", \"in-kind volunteer value for our grant report\", \"contributed services\", \"volunteer impact for the annual report\" or \"how much are our volunteers worth\"."
 ---
 
 # Volunteer value report

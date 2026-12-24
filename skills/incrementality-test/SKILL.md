@@ -1,6 +1,6 @@
 ---
 name: incrementality-test
-description: Designs and reads geo holdout or conversion lift tests that show whether an ad channel drives sales it would not have got anyway: matched markets, power and minimum detectable effect, a pre-registered decision rule, and a readout with intervals. Use when the user asks "is this channel incremental", "design a geo test", "holdout test", "conversion lift", "matched market test" or "did the test work".
+description: "Designs and reads geo holdout or conversion lift tests that show whether an ad channel drives sales it would not have got anyway: matched markets, power and minimum detectable effect, a pre-registered decision rule, and a readout with intervals. Use when the user asks \"is this channel incremental\", \"design a geo test\", \"holdout test\", \"conversion lift\", \"matched market test\" or \"did the test work\"."
 ---
 
 # Incrementality test

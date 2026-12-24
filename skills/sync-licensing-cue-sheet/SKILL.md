@@ -1,6 +1,6 @@
 ---
 name: sync-licensing-cue-sheet
-description: Prepares sync licensing paperwork for a pitch or placement: checks writer and publisher splits and master ownership total 100%, builds a music cue sheet with usage types and timings, drafts library/supervisor metadata as CSV and lists open clearance questions, without ever claiming rights are cleared. Use when the user says "cue sheet", "sync pitch", "music supervisor wants metadata", "one-stop", "splits sheet", "placement paperwork" or "PRO registration for my sync".
+description: "Prepares sync licensing paperwork for a pitch or placement: checks writer and publisher splits and master ownership total 100%, builds a music cue sheet with usage types and timings, drafts library/supervisor metadata as CSV and lists open clearance questions, without ever claiming rights are cleared. Use when the user says \"cue sheet\", \"sync pitch\", \"music supervisor wants metadata\", \"one-stop\", \"splits sheet\", \"placement paperwork\" or \"PRO registration for my sync\"."
 ---
 
 # Sync licensing and cue sheet

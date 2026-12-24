@@ -1,6 +1,6 @@
 ---
 name: hoa-condo-document-review
-description: Reads a condo or HOA resale packet (budget, reserve study, minutes, CC&Rs, bylaws, rules) and pulls out what a buyer or investor needs before the review period ends: reserve funding against the study, special assessments, litigation, insurance changes, rental and short-term rental limits, with a red-amber-green table quoting each clause and page, and questions for the manager. Use when the user asks to "review HOA documents", "condo resale packet", "is this HOA healthy", "can I rent this condo" or "check the reserve study".
+description: "Reads a condo or HOA resale packet (budget, reserve study, minutes, CC&Rs, bylaws, rules) and pulls out what a buyer or investor needs before the review period ends: reserve funding against the study, special assessments, litigation, insurance changes, rental and short-term rental limits, with a red-amber-green table quoting each clause and page, and questions for the manager. Use when the user asks to \"review HOA documents\", \"condo resale packet\", \"is this HOA healthy\", \"can I rent this condo\" or \"check the reserve study\"."
 ---
 
 # HOA / condo document review

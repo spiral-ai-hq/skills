@@ -1,6 +1,6 @@
 ---
 name: freshdesk-helpscout-support
-description: Works a Freshdesk or Help Scout support queue: lists open tickets with complete paging, reads full threads including private notes, links knowledge-base articles, and leaves reply drafts or private notes for a person to send, then ranks tickets and names shared themes. Use when the user says "go through our Freshdesk queue", "triage Help Scout", "draft replies to open tickets", or "what are customers writing in about".
+description: "Works a Freshdesk or Help Scout support queue: lists open tickets with complete paging, reads full threads including private notes, links knowledge-base articles, and leaves reply drafts or private notes for a person to send, then ranks tickets and names shared themes. Use when the user says \"go through our Freshdesk queue\", \"triage Help Scout\", \"draft replies to open tickets\", or \"what are customers writing in about\"."
 ---
 
 # Freshdesk / Help Scout queue work

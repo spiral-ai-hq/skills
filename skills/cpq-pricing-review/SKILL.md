@@ -1,6 +1,6 @@
 ---
 name: cpq-pricing-review
-description: Reviews and safely changes Salesforce CPQ (SBQQ) or Revenue Cloud price rules, price conditions and actions, product bundles, option constraints and quote templates: maps rule evaluation order, finds conflicts and broken bundles, builds a quote test matrix and checks changes in a sandbox before production. Use when the user asks to "review our CPQ price rules", "why is this quote total wrong", "fix a bundle", "change a discount rule" or "audit Salesforce CPQ".
+description: "Reviews and safely changes Salesforce CPQ (SBQQ) or Revenue Cloud price rules, price conditions and actions, product bundles, option constraints and quote templates: maps rule evaluation order, finds conflicts and broken bundles, builds a quote test matrix and checks changes in a sandbox before production. Use when the user asks to \"review our CPQ price rules\", \"why is this quote total wrong\", \"fix a bundle\", \"change a discount rule\" or \"audit Salesforce CPQ\"."
 ---
 
 # CPQ pricing review

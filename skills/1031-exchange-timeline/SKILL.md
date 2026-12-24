@@ -1,6 +1,6 @@
 ---
 name: 1031-exchange-timeline
-description: Plans and tracks a US like-kind exchange under IRC section 1031 so an investor does not miss the 45-day identification or 180-day exchange deadline: computes both dates, checks the identification list against the three-property, 200% or 95% rule, flags likely cash or mortgage boot, and lists the documents the qualified intermediary needs. Not tax advice. Use when the user asks about a "1031 exchange", "45-day deadline", "180-day deadline", "identify replacement property" or "will I have boot".
+description: "Plans and tracks a US like-kind exchange under IRC section 1031 so an investor does not miss the 45-day identification or 180-day exchange deadline: computes both dates, checks the identification list against the three-property, 200% or 95% rule, flags likely cash or mortgage boot, and lists the documents the qualified intermediary needs. Not tax advice. Use when the user asks about a \"1031 exchange\", \"45-day deadline\", \"180-day deadline\", \"identify replacement property\" or \"will I have boot\"."
 ---
 
 # 1031 exchange timeline

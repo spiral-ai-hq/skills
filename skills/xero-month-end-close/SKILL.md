@@ -1,6 +1,6 @@
 ---
 name: xero-month-end-close
-description: Runs a month-end close checklist against a live Xero organisation through a Xero connector or the Xero Accounting API: trial balance, bank reconciliations, AR and AP control ties per currency, draft and unapproved documents, late manual journals and suspense balances, with proposed (never posted) accruals and a close checklist. Use when the user asks to "close the month in Xero", "month-end checklist", "Xero reconciliation status", "what is left to close" or "is the period ready to lock".
+description: "Runs a month-end close checklist against a live Xero organisation through a Xero connector or the Xero Accounting API: trial balance, bank reconciliations, AR and AP control ties per currency, draft and unapproved documents, late manual journals and suspense balances, with proposed (never posted) accruals and a close checklist. Use when the user asks to \"close the month in Xero\", \"month-end checklist\", \"Xero reconciliation status\", \"what is left to close\" or \"is the period ready to lock\"."
 ---
 
 # Xero month-end close

@@ -1,6 +1,6 @@
 ---
 name: marketing-cloud-engagement
-description: Helps build and review Salesforce Marketing Cloud Engagement journeys, AMPscript and SQL query activities: reads data extension schemas first, writes SQL with explicit fields and primary-key checks, AMPscript with fallbacks tested on sample rows, and checks journey entry, re-entry, exit, waits and unsubscribe handling. Use when the user asks for "AMPscript", "SQL query activity", "Journey Builder", "data extension query", "review my journey" or "Marketing Cloud personalization".
+description: "Helps build and review Salesforce Marketing Cloud Engagement journeys, AMPscript and SQL query activities: reads data extension schemas first, writes SQL with explicit fields and primary-key checks, AMPscript with fallbacks tested on sample rows, and checks journey entry, re-entry, exit, waits and unsubscribe handling. Use when the user asks for \"AMPscript\", \"SQL query activity\", \"Journey Builder\", \"data extension query\", \"review my journey\" or \"Marketing Cloud personalization\"."
 ---
 
 # Marketing Cloud Engagement

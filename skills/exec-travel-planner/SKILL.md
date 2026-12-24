@@ -1,6 +1,6 @@
 ---
 name: exec-travel-planner
-description: Builds a complete executive trip from the company travel policy, the principal's preferences and the meeting schedule: policy-compliant flight and hotel options per leg, checks on connections, time zones, meeting-to-airport times and entry rules, then a time-ordered itinerary and a one-page day-of sheet with contingencies. Never books or pays. Use when an assistant asks to "plan a trip for my exec", "build an itinerary", "travel options within policy", "day-of sheet" or "check this travel plan".
+description: "Builds a complete executive trip from the company travel policy, the principal's preferences and the meeting schedule: policy-compliant flight and hotel options per leg, checks on connections, time zones, meeting-to-airport times and entry rules, then a time-ordered itinerary and a one-page day-of sheet with contingencies. Never books or pays. Use when an assistant asks to \"plan a trip for my exec\", \"build an itinerary\", \"travel options within policy\", \"day-of sheet\" or \"check this travel plan\"."
 ---
 
 # Executive travel planner

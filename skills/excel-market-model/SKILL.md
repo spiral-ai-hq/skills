@@ -1,6 +1,6 @@
 ---
 name: excel-market-model
-description: Builds a market sizing model in Excel with live formulas: an inputs sheet with sources, top-down and bottom-up calculation sheets, a reconciliation of the two methods, a scenario switch and a sensitivity grid, then checks for hardcoded numbers and broken references. Use when the user asks to "size the market", "build a TAM SAM SOM model", "market model in Excel", "top-down and bottom-up sizing" or "make a market sizing spreadsheet the client can change".
+description: "Builds a market sizing model in Excel with live formulas: an inputs sheet with sources, top-down and bottom-up calculation sheets, a reconciliation of the two methods, a scenario switch and a sensitivity grid, then checks for hardcoded numbers and broken references. Use when the user asks to \"size the market\", \"build a TAM SAM SOM model\", \"market model in Excel\", \"top-down and bottom-up sizing\" or \"make a market sizing spreadsheet the client can change\"."
 ---
 
 # Excel market model

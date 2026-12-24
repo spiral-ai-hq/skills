@@ -1,6 +1,6 @@
 ---
 name: shift-handoff
-description: Writes the next support shift's one-page handoff brief from the live ticket queue: at-risk tickets by SLA time left, open escalations with owners, tickets grouped by incident, promises made to customers and anything unusual, without customer personal data. Use when the user says "write the shift handoff", "end of shift summary", "what does the next shift need to know", or "handover notes for the queue".
+description: "Writes the next support shift's one-page handoff brief from the live ticket queue: at-risk tickets by SLA time left, open escalations with owners, tickets grouped by incident, promises made to customers and anything unusual, without customer personal data. Use when the user says \"write the shift handoff\", \"end of shift summary\", \"what does the next shift need to know\", or \"handover notes for the queue\"."
 ---
 
 # Shift handoff

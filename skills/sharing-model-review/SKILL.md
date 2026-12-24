@@ -1,6 +1,6 @@
 ---
 name: sharing-model-review
-description: Builds one picture of who can see and edit what in a Salesforce org: organization-wide defaults, role hierarchy, sharing rules, permission sets, permission set groups, profiles and manual shares, traces why a user can access a record, and ranks over-exposure. Read-only. Use when the user asks "who can see this record", "why can this user edit accounts", "review our sharing model", "Salesforce security review", "OWD audit" or "too many people have View All".
+description: "Builds one picture of who can see and edit what in a Salesforce org: organization-wide defaults, role hierarchy, sharing rules, permission sets, permission set groups, profiles and manual shares, traces why a user can access a record, and ranks over-exposure. Read-only. Use when the user asks \"who can see this record\", \"why can this user edit accounts\", \"review our sharing model\", \"Salesforce security review\", \"OWD audit\" or \"too many people have View All\"."
 ---
 
 # Sharing model review

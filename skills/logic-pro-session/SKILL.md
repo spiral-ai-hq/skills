@@ -1,6 +1,6 @@
 ---
 name: logic-pro-session
-description: Guides work inside Apple Logic Pro step by step: building a session template with track stacks, aux buses and naming, gain staging before plugins, plugin order per stack, and stem and mix bounces with stated sample rate, bit depth and tails, giving menu paths and key commands since Logic has no scripting API. Use when the user says "set up my Logic session", "Logic Pro template", "track stacks", "how do I route a reverb bus in Logic", "gain staging in Logic", "export stems from Logic" or "bounce my mix in Logic".
+description: "Guides work inside Apple Logic Pro step by step: building a session template with track stacks, aux buses and naming, gain staging before plugins, plugin order per stack, and stem and mix bounces with stated sample rate, bit depth and tails, giving menu paths and key commands since Logic has no scripting API. Use when the user says \"set up my Logic session\", \"Logic Pro template\", \"track stacks\", \"how do I route a reverb bus in Logic\", \"gain staging in Logic\", \"export stems from Logic\" or \"bounce my mix in Logic\"."
 ---
 
 # Logic Pro session

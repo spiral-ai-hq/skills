@@ -1,6 +1,6 @@
 ---
 name: programmatic-dv360-audit
-description: Audits a Display & Video 360 or The Trade Desk programmatic account from report exports: spend on made-for-advertising sites, unknown apps and low-viewability placements, frequency over cap, deal vs open-auction performance and missing brand-safety exclusions, sorted by spend at risk with exclusion-list CSVs. Use when the user asks to "audit DV360", "audit The Trade Desk", "programmatic waste", "MFA sites", "check our placements" or "brand safety review".
+description: "Audits a Display & Video 360 or The Trade Desk programmatic account from report exports: spend on made-for-advertising sites, unknown apps and low-viewability placements, frequency over cap, deal vs open-auction performance and missing brand-safety exclusions, sorted by spend at risk with exclusion-list CSVs. Use when the user asks to \"audit DV360\", \"audit The Trade Desk\", \"programmatic waste\", \"MFA sites\", \"check our placements\" or \"brand safety review\"."
 ---
 
 # Programmatic audit (DV360 / The Trade Desk)

@@ -1,6 +1,6 @@
 ---
 name: uk-charity-compliance
-description: Prepares UK charity filings for a trustee to review: checks Gift Aid donation records against HMRC's declaration and donor-benefit rules, drafts the Charities Online claim schedule, maps the accounts to the Charity Commission for England and Wales annual return, and lists deadlines; it never submits anything. Use when the user says "Gift Aid claim", "Charities Online schedule", "check our Gift Aid declarations", "Charity Commission annual return", "annual return questions" or "when are our charity accounts due".
+description: "Prepares UK charity filings for a trustee to review: checks Gift Aid donation records against HMRC's declaration and donor-benefit rules, drafts the Charities Online claim schedule, maps the accounts to the Charity Commission for England and Wales annual return, and lists deadlines; it never submits anything. Use when the user says \"Gift Aid claim\", \"Charities Online schedule\", \"check our Gift Aid declarations\", \"Charity Commission annual return\", \"annual return questions\" or \"when are our charity accounts due\"."
 ---
 
 # UK charity compliance

@@ -1,6 +1,6 @@
 ---
 name: contract-to-close-tracker
-description: Reads a signed US residential purchase agreement and tracks every contingency and deadline from acceptance to closing: earnest money, inspection, appraisal, financing, title, HOA documents, walkthrough and closing, with calendar dates, day-count rules, 72-hour alerts and reminder drafts. Not legal advice. Use when the user says "track the deadlines on this contract", "contract to close timeline", "when is the inspection contingency due", "transaction calendar" or "what dates are coming up on this deal".
+description: "Reads a signed US residential purchase agreement and tracks every contingency and deadline from acceptance to closing: earnest money, inspection, appraisal, financing, title, HOA documents, walkthrough and closing, with calendar dates, day-count rules, 72-hour alerts and reminder drafts. Not legal advice. Use when the user says \"track the deadlines on this contract\", \"contract to close timeline\", \"when is the inspection contingency due\", \"transaction calendar\" or \"what dates are coming up on this deal\"."
 ---
 
 # Contract-to-close tracker
