@@ -23,7 +23,7 @@ Use when designing, documenting or testing an HL7 v2.x interface. Reference: the
    - MSH-9 has message type, trigger event and message structure (e.g. `ADT^A01^ADT_A01`); a missing trigger event or wrong structure is a common reject cause.
    - MSH-10 control ID is unique; MSH-11 processing ID (P/T/D); MSH-12 version.
    - For MLLP: each message framed as `0x0B` + message + `0x1C 0x0D`.
-2. **Parse segment by segment.** With Python, the `hl7` package (`pip install hl7`; `hl7.parse(msg)` with `\r` separators) or `python-hl7apy` for version-aware validation; on the JVM, HAPI HL7v2. Without a library, split on `\r`, then `|`, then `~` (repetitions), `^` (components) and `&` (subcomponents). List each populated field as: segment-field.component (e.g. PID-3.1), data type (CX, XPN, XAD, CWE/CE, TS/DTM, NM, ST), and sample value (masked).
+2. **Parse segment by segment.** With Python, the `hl7` package (`pip install hl7`; `hl7.parse(msg)` with `\r` separators) or `hl7apy` (`pip install hl7apy`) for version-aware validation; on the JVM, HAPI HL7v2. Without a library, split on `\r`, then `|`, then `~` (repetitions), `^` (components) and `&` (subcomponents). List each populated field as: segment-field.component (e.g. PID-3.1), data type (CX, XPN, XAD, CWE/CE, TS/DTM, NM, ST), and sample value (masked).
 3. **Key fields to map** (minimum):
    - PID-3 patient identifier list (repeating CX: ID, assigning authority PID-3.4, identifier type PID-3.5 such as MR), PID-5 name, PID-7 birth date, PID-8 sex, PID-11 address, PID-18 account number.
    - PV1-2 patient class, PV1-3 assigned location (point of care^room^bed^facility), PV1-7 attending, PV1-19 visit number, PV1-44/45 admit/discharge date-time.
