@@ -1,6 +1,6 @@
 # Spiral Skills
 
-A free, open library of **251 Agent Skills** for Claude: ready-made instructions that teach Claude a specific job, from reviewing a Terraform plan to coding an inpatient chart or preparing a Gift Aid claim.
+A free, open library of **Agent Skills** for Claude: ready-made instructions that teach Claude a specific job, from reviewing a Terraform plan to coding an inpatient chart or preparing a Gift Aid claim.
 
 Every skill is one folder with a `SKILL.md` in the open [Agent Skills](https://agentskills.io) format, so it works in Claude Code, the Claude apps and any agent that reads skills. Each one is written to do one job well, with the steps, checks and pitfalls a practitioner would use.
 
