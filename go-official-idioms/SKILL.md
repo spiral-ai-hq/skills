@@ -56,7 +56,7 @@ Do not cite third-party style guides as authority.
 **Standard library first**
 - HTTP routing: `net/http.ServeMux` with method/wildcard patterns (1.22+) before adding a router.
 - Logging: `log/slog` (1.21+) before adding a logging library.
-- Slices and maps: `slices.Sort`, `slices.Contains`, `maps.Keys` (1.21+/1.23 iterators) before hand-written helpers.
+- Slices and maps: `slices.Sort` and `slices.Contains` (1.21+), and `maps.Keys` (1.23+, returns an iterator; before 1.23 it exists only in `golang.org/x/exp/maps`) before hand-written helpers.
 - Adding a third-party dependency needs a stated reason the standard library does not cover.
 
 **Docs and tests**
@@ -81,6 +81,6 @@ For a review:
 
 | File:line | Finding | Rule (source) | Suggested change |
 |---|---|---|---|
-| store/user.go:42 | logs and returns err | CRC: Handle errors | return wrapped error only |
+| store/user.go:42 | logs and returns err, so the caller logs it twice | Go blog: Working with Errors in Go 1.13 | return `fmt.Errorf("load user: %w", err)` and log once at the top |
 
 For a change: the diff summary, the `go` directive assumed, then the results of `gofmt -l`, `go vet` and `go test -race` (pass/fail and counts).
