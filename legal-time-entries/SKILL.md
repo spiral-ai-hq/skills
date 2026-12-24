@@ -1,0 +1,61 @@
+---
+name: legal-time-entries
+description: Writes and cleans up narrative time entries for lawyers, paralegals and legal staff so they follow a client's outside counsel billing guidelines, including task-based UTBMS codes, increments, block billing rules, vague-description bans and non-billable tasks, ready for LEDES e-billing. Use when someone asks to "write my time entries", "fix these billing narratives", "make these entries compliant with the client guidelines", "assign UTBMS codes", or pastes daily notes, calendar items or a timesheet export to turn into billable entries.
+---
+
+# Legal Time Entries
+
+Turn rough notes into clear, guideline-compliant billing narratives that a client's e-billing reviewer will accept.
+
+## When to use
+- Drafting entries from notes, emails, calendar or document history.
+- Reviewing a prebill for guideline breaches before it goes out.
+
+## When not to use
+- Deciding what is ethically billable or resolving a fee dispute. The responsible attorney decides those. The output is a draft for the timekeeper and billing attorney to approve, not legal or ethics advice.
+
+## Before you start
+Ask for:
+1. The client's outside counsel or billing guidelines (the actual document), the matter number, and whether the matter uses UTBMS codes and LEDES (and which format the e-billing platform requires).
+2. The raw notes: date, timekeeper, time spent, what was done, who was involved.
+3. Firm rules: minimum increment (often 0.1 hour, confirm), house style for names (initials or full names), and whether privileged detail must be kept out of narratives.
+
+Client matters are confidential. Keep the notes and guidelines local; do not paste them into third-party tools.
+
+## Workflow
+1. **Extract rules** from the guidelines into a checklist: increment, block billing ban, banned or non-billable tasks (often: file opening, conflicts checks, clerical work, internal conferences beyond a limit, legal research over a threshold without approval, travel rules, multiple attendees), required detail, rate or staffing approvals, and expense rules.
+2. **Split work into one task per entry** when block billing is banned. Each entry gets its own time.
+3. **Write each narrative** in the pattern: action verb + specific object + purpose. Example: "Draft motion to compel production of 2024 sales records; review defendant's responses to Requests 4-9 for deficiencies." Avoid "attention to file", "work on matter", "review documents", "various emails".
+4. **Name people by role** ("conference with client CFO re ...") following house style.
+5. **Protect privilege.** Describe the task, not legal strategy or advice content.
+6. **Assign codes** where required. UTBMS litigation phase codes (L100 to L500 series) and activity codes such as A101 Plan and prepare for, A102 Research, A103 Draft/revise, A104 Review/analyze, A105 Communicate (in firm), A106 Communicate (with client), A107 Communicate (other outside counsel), A108 Communicate (other external), A109 Appear for/attend, A110 Manage data/files, A111 Other. Confirm the client's code set; counseling and project code sets differ.
+7. **Flag, do not hide.** Mark entries that are likely non-billable or need approval, instead of rewording them to slip past review.
+
+## Before and after examples
+| Rough note | Compliant narrative |
+|---|---|
+| "Emails re discovery 1.2" | "Draft email to opposing counsel re deficiencies in responses to Requests 4-9 (0.4); conference with client GC re document collection schedule (0.5); review client's revised custodian list (0.3)." (split into three entries if block billing is banned) |
+| "Research" | "Research Delaware case law on enforceability of non-solicitation provisions for motion to dismiss." |
+| "File review" | "Review deposition transcript of J. Smith (pp. 1-140) to identify testimony on contract formation for summary judgment brief." |
+| "Admin" | Flag: likely non-billable clerical task. |
+
+## Prebill review pass
+1. Sort entries by timekeeper and date; check daily totals are plausible.
+2. Search narratives for banned words from the guidelines ("attention to", "various", "review file").
+3. Check staffing rules: number of attendees at meetings and calls, and approved timekeepers.
+4. Check task caps (for example research hours) and approval notes.
+5. List every flag with the guideline section for the billing attorney.
+
+## Checks / Common mistakes
+- Time in each entry matches the source and the increment rule; totals match the day.
+- No block billing where banned; no task in two entries.
+- No clerical tasks billed at professional rates if the guidelines forbid it.
+- Consistent tense (past) and no abbreviations the client will not know.
+- Do not change hours to fit caps. Report the conflict to the user.
+- Narrative detail is enough for a reviewer who never saw the file.
+
+## E-billing format
+If the client uses e-billing, entries are usually submitted in a LEDES format (often LEDES 1998B, a pipe-delimited text file) generated by the firm's billing system, not written by hand. Check which LEDES version and code set the client's platform expects, and keep narratives within any character limit it sets.
+
+## Output
+A table: Date, Timekeeper, Hours, Task code, Activity code, Narrative, Guideline flag. Then a short list of flagged entries with the guideline section they may breach, for the billing attorney to decide.
